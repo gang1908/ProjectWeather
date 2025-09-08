@@ -21,12 +21,27 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		6A81A8832E6F10BB00A9AF31 /* Models */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Models;
+			sourceTree = "<group>";
+		};
+		6A81A8F22E6F127300A9AF31 /* ViewComponents */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ViewComponents;
+			sourceTree = "<group>";
+		};
 		6A8B17032E394E6900FD638C /* ProjectWeather */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 				6A8B17132E394E6B00FD638C /* Exceptions for "ProjectWeather" folder in "ProjectWeather" target */,
 			);
 			path = ProjectWeather;
+			sourceTree = "<group>";
+		};
+		6AE10B9B2E6DD8EA00894919 /* Controllers */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Controllers;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -45,6 +60,9 @@
 		6A8B16F82E394E6900FD638C = {
 			isa = PBXGroup;
 			children = (
+				6A81A8F22E6F127300A9AF31 /* ViewComponents */,
+				6A81A8832E6F10BB00A9AF31 /* Models */,
+				6AE10B9B2E6DD8EA00894919 /* Controllers */,
 				6A8B17032E394E6900FD638C /* ProjectWeather */,
 				6A8B17022E394E6900FD638C /* Products */,
 			);
@@ -74,7 +92,10 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
+				6A81A8832E6F10BB00A9AF31 /* Models */,
+				6A81A8F22E6F127300A9AF31 /* ViewComponents */,
 				6A8B17032E394E6900FD638C /* ProjectWeather */,
+				6AE10B9B2E6DD8EA00894919 /* Controllers */,
 			);
 			name = ProjectWeather;
 			packageProductDependencies = (
@@ -150,7 +171,6 @@
 				INFOPLIST_FILE = ProjectWeather/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -178,7 +198,6 @@
 				INFOPLIST_FILE = ProjectWeather/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
